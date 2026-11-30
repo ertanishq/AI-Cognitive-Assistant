@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <radialGradient id="catGrad" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fdba74"/>
+      <stop offset="60%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </radialGradient>
+    <filter id="catShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#7c2d12" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="200" height="200" rx="28" fill="#fff7ed"/>
+  <!-- Ears -->
+  <polygon points="58,95 45,46 90,68" fill="url(#catGrad)" filter="url(#catShadow)"/>
+  <polygon points="62,90 52,55 84,72" fill="#fecdd3"/>
+  <polygon points="142,95 155,46 110,68" fill="url(#catGrad)" filter="url(#catShadow)"/>
+  <polygon points="138,90 148,55 116,72" fill="#fecdd3"/>
+  <!-- Head -->
+  <ellipse cx="100" cy="115" rx="56" ry="46" fill="url(#catGrad)" filter="url(#catShadow)"/>
+  <!-- Cheeks / Muzzle -->
+  <ellipse cx="88" cy="128" rx="15" ry="12" fill="#ffffff" opacity="0.9"/>
+  <ellipse cx="112" cy="128" rx="15" ry="12" fill="#ffffff" opacity="0.9"/>
+  <!-- Eyes -->
+  <ellipse cx="78" cy="106" rx="8" ry="11" fill="#1e293b"/>
+  <ellipse cx="122" cy="106" rx="8" ry="11" fill="#1e293b"/>
+  <!-- Eye highlights -->
+  <circle cx="76" cy="102" r="3.5" fill="#ffffff"/>
+  <circle cx="120" cy="102" r="3.5" fill="#ffffff"/>
+  <!-- Nose -->
+  <polygon points="100,120 94,115 106,115" fill="#f43f5e"/>
+  <!-- Mouth -->
+  <path d="M94 122 Q100 128 100 123 Q100 128 106 122" fill="none" stroke="#7c2d12" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Whiskers -->
+  <path d="M50 118 L76 122 M48 128 L74 127 M52 136 L76 132" fill="none" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+  <path d="M150 118 L124 122 M152 128 L126 127 M148 136 L124 132" fill="none" stroke="#7c2d12" stroke-width="2" stroke-linecap="round"/>
+</svg>

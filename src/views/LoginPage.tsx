@@ -11,6 +11,7 @@ import {
   UserRound,
 } from "lucide-react"
 import Link from "next/link"
+import { useRouter } from "next/navigation"
 import { Brand } from "../components/SiteHeader"
 
 export type LoginRole = "user" | "caregiver" | "admin"
@@ -67,6 +68,7 @@ const loginCopy: Record<LoginRole, LoginCopy> = {
 }
 
 export function LoginPage({ role }: { role: LoginRole }) {
+  const router = useRouter()
   const copy = loginCopy[role]
   const Icon = copy.icon
   const [showPassword, setShowPassword] = useState(false)
@@ -93,6 +95,11 @@ export function LoginPage({ role }: { role: LoginRole }) {
     setPasswordError(nextPasswordError)
     if (nextIdentifierError || nextPasswordError) {
       setFeedback({ kind: "error", message: "Check the information below and try again." })
+      return
+    }
+
+    if (role === "user") {
+      router.push("/user/dashboard")
       return
     }
 

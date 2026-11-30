@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <radialGradient id="teaGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </radialGradient>
+    <filter id="teaShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#312e81" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="200" height="200" rx="28" fill="#eef2ff"/>
+  <!-- Teapot Spout -->
+  <path d="M60 105 C40 95 30 75 42 70 C48 68 54 82 66 94 Z" fill="#6366f1" filter="url(#teaShadow)"/>
+  <!-- Teapot Handle -->
+  <path d="M142 90 C168 90 168 135 140 135" fill="none" stroke="#4f46e5" stroke-width="12" stroke-linecap="round"/>
+  <!-- Teapot Pot Body -->
+  <ellipse cx="102" cy="116" rx="46" ry="38" fill="url(#teaGrad)" filter="url(#teaShadow)"/>
+  <!-- Lid & Knob -->
+  <ellipse cx="102" cy="80" rx="26" ry="8" fill="#4f46e5"/>
+  <circle cx="102" cy="68" r="7" fill="#fbbf24"/>
+  <!-- Base -->
+  <ellipse cx="102" cy="152" rx="28" ry="6" fill="#3730a3"/>
+</svg>

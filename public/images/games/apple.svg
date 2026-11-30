@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <radialGradient id="appleGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ff6b6b"/>
+      <stop offset="50%" stop-color="#e02424"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </radialGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#7f1d1d" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="200" height="200" rx="28" fill="#fef2f2"/>
+  <!-- Stem -->
+  <path d="M100 48 Q106 30 120 28" fill="none" stroke="#78350f" stroke-width="6" stroke-linecap="round"/>
+  <!-- Leaf -->
+  <path d="M104 42 C120 32 138 38 134 52 C120 58 106 50 104 42 Z" fill="url(#leafGrad)"/>
+  <!-- Apple Body -->
+  <path d="M100 60 C80 46 45 55 45 92 C45 132 82 165 100 168 C118 165 155 132 155 92 C155 55 120 46 100 60 Z" fill="url(#appleGrad)" filter="url(#shadow)"/>
+  <!-- Highlights -->
+  <ellipse cx="75" cy="85" rx="14" ry="24" transform="rotate(-25 75 85)" fill="#ffffff" opacity="0.3"/>
+  <ellipse cx="70" cy="78" rx="6" ry="10" transform="rotate(-25 70 78)" fill="#ffffff" opacity="0.5"/>
+</svg>

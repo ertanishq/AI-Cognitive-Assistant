@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bananaGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="60%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+    <filter id="bShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#854d0e" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="200" height="200" rx="28" fill="#fefce8"/>
+  <!-- Banana Curve -->
+  <path d="M42 65 C48 120 95 158 152 142 C158 140 162 135 158 130 C125 136 76 112 60 62 C58 56 40 58 42 65 Z" fill="url(#bananaGrad)" filter="url(#bShadow)"/>
+  <!-- Stem & Tip -->
+  <path d="M42 65 L36 58 C34 55 38 52 42 54 L46 62 Z" fill="#65a30d"/>
+  <path d="M152 142 L160 144 C162 145 160 148 158 147 L152 144 Z" fill="#713f12"/>
+  <!-- Highlight Stripe -->
+  <path d="M52 74 C66 116 108 138 146 132" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+</svg>

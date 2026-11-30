@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cupGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="coffeeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#78350f"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </linearGradient>
+    <filter id="cShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <rect width="200" height="200" rx="28" fill="#f8fafc"/>
+  <!-- Saucer -->
+  <ellipse cx="100" cy="156" rx="66" ry="14" fill="#cbd5e1"/>
+  <ellipse cx="100" cy="154" rx="60" ry="11" fill="#f1f5f9"/>
+  <!-- Handle -->
+  <path d="M135 90 C162 90 162 130 132 132" fill="none" stroke="#e2e8f0" stroke-width="14" stroke-linecap="round"/>
+  <path d="M135 90 C156 90 156 130 132 132" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+  <!-- Cup Body -->
+  <path d="M55 82 L65 140 C67 148 76 152 86 152 L114 152 C124 152 133 148 135 140 L145 82 Z" fill="url(#cupGrad)" filter="url(#cShadow)"/>
+  <!-- Coffee Liquid Top -->
+  <ellipse cx="100" cy="82" rx="45" ry="12" fill="url(#coffeeGrad)"/>
+  <ellipse cx="100" cy="82" rx="38" ry="8" fill="#92400e" opacity="0.6"/>
+  <!-- Steam -->
+  <path d="M85 64 Q80 50 88 40 Q94 30 88 20" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <path d="M102 60 Q96 46 104 36 Q110 26 104 16" fill="none" stroke="#94a3b8" stroke-width="3.5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M118 64 Q112 50 120 40 Q126 30 120 20" fill="none" stroke="#94a3b8" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+</svg>

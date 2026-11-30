@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <radialGradient id="petalsGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#db2777"/>
+    </radialGradient>
+    <radialGradient id="flCenter" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </radialGradient>
+    <filter id="flShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#831843" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <rect width="200" height="200" rx="28" fill="#fdf2f8"/>
+  <!-- Stem & Leaf -->
+  <path d="M100 115 L100 170" stroke="#16a34a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M102 146 C124 136 138 145 130 156 C116 158 104 150 102 146 Z" fill="#15803d"/>
+  <!-- Petals -->
+  <g filter="url(#flShadow)">
+    <circle cx="100" cy="65" r="24" fill="url(#petalsGrad)"/>
+    <circle cx="132" cy="84" r="24" fill="url(#petalsGrad)"/>
+    <circle cx="124" cy="120" r="24" fill="url(#petalsGrad)"/>
+    <circle cx="76" cy="120" r="24" fill="url(#petalsGrad)"/>
+    <circle cx="68" cy="84" r="24" fill="url(#petalsGrad)"/>
+  </g>
+  <!-- Center Core -->
+  <circle cx="100" cy="94" r="22" fill="url(#flCenter)" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="95" cy="88" r="3" fill="#ffffff" opacity="0.6"/>
+</svg>
